@@ -1,5 +1,9 @@
 # Smart Prompt: Strategické interaktivní prezentace (McKinsey standard)
 
+> Online článek a kontext na Vibemaker: [Prezentace ve standardu McKinsey](https://vibemaker.cz/clanek/strategicke-prezentace-mckinsey/)
+
+[![Prezentace ve standardu McKinsey](docs/nahled.gif)](https://vibemaker.cz/clanek/strategicke-prezentace-mckinsey/)
+
 [English](README.md)
 
 Prompt pro manažerské a analytické prezentace, který převádí surová data a reporty do jediného offline HTML souboru s principem pyramidy, KPI kartami, inline SVG grafy a poznámkami přednášejícího.

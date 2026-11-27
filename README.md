@@ -1,5 +1,9 @@
 # Smart Prompt: Strategic Interactive Presentations (McKinsey Standard)
 
+> Article and context on Vibemaker: [Strategic Presentations (McKinsey Standard)](https://vibemaker.cz/clanek/strategicke-prezentace-mckinsey/)
+
+[![Strategic Presentations (McKinsey Standard)](docs/nahled.gif)](https://vibemaker.cz/clanek/strategicke-prezentace-mckinsey/)
+
 [Česky](README.cs.md)
 
 An executive presentation prompt that turns raw reports and data into a single offline HTML deck structured around the Minto Pyramid Principle, KPI cards, inline SVG charts and presenter notes.
