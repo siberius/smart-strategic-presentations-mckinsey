@@ -2,7 +2,11 @@
 
 > Online článek a kontext na Vibemaker: [Prezentace ve standardu McKinsey](https://vibemaker.cz/clanek/strategicke-prezentace-mckinsey/)
 
-[![Prezentace ve standardu McKinsey](docs/nahled.gif)](https://vibemaker.cz/clanek/strategicke-prezentace-mckinsey/)
+<p align="center">
+  <a href="https://vibemaker.cz/clanek/strategicke-prezentace-mckinsey/">
+    <img src="docs/nahled.gif" alt="Prezentace ve standardu McKinsey">
+  </a>
+</p>
 
 [English](README.md)
 

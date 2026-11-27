@@ -2,7 +2,11 @@
 
 > Article and context on Vibemaker: [Strategic Presentations (McKinsey Standard)](https://vibemaker.cz/clanek/strategicke-prezentace-mckinsey/)
 
-[![Strategic Presentations (McKinsey Standard)](docs/nahled.gif)](https://vibemaker.cz/clanek/strategicke-prezentace-mckinsey/)
+<p align="center">
+  <a href="https://vibemaker.cz/clanek/strategicke-prezentace-mckinsey/">
+    <img src="docs/nahled.gif" alt="Strategic Presentations (McKinsey Standard)">
+  </a>
+</p>
 
 [Česky](README.cs.md)
 
